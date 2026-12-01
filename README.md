@@ -46,3 +46,6 @@ Data Analytics | Excel Dashboard Project
 Author
 
 Mahak Gupta
+## Dashboard Preview
+
+![Online Retail Sales Dashboard](Dashboard.png)
